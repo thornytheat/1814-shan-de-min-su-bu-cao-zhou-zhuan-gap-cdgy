@@ -1,0 +1,14 @@
+linen_TITLE = '山地民宿布草周转缺口'
+linen_ROLE = '民宿集群客房主管'
+linen_DOCUMENT = '布草送洗周转单'
+linen_OUTCOME = '下班次布草缺口'
+linen_UNIT = '套'
+linen_ACTION = '安排院间调拨'
+linen_HOLD = '隔离潮湿未验收包'
+linen_BASE_CAPACITY = 210
+linen_CAPACITY_LABEL = '布草可调拨套数'
+linen_AREA_NAMES = ('山门院', '溪畔院', '半山院')
+linen_BRIEF = '周转按退房、送回与夜间到店编组。潮湿包不纳入可调拨库存。'
+linen_FIELDS = (('checkout', '集中退房数', '2', '34'), ('linen_stock', '库内周转套', '2', '31'), ('van_gap', '送回间隔', '2', '21'), ('room_mix', '加床与套房档', '1', '13'))
+linen_ALGORITHM = 'poisson'
+linen_CLASSIFICATION = False
